@@ -1,4 +1,4 @@
-# Amir Games Studio website
+# Amir Games Studio
 
 Source of https://amirhosseinh73.github.io/, the home page of Amir Games Studio: casual mobile games for Android, made by one developer.
 
